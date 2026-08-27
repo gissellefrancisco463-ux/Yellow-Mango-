@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title> Yellow Mango </title>    
+        <link  rel="stylesheet" href="styles.css">
+        <link rel="icon" href="img/bear.png">
+      
+        <style>
+           h1{
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+           }
+        </style>
+    </head>
+    
+    <body>
+            <div class="navbar">
+            <div class="logo">🥭 Yellow Mango</div>
+            <ul>
+            <li><a href="#id-3">Recipes</a></li>
+            <li><a href="#id-2">About Us</a></li>
+            <li><a href="Journal">Journal</a></li>
+            <li><a href="#id-4">Contact</a></li>
+            </ul>
+
+            <button id="theme-button" type="button">Dark Mode</button>
+        </div>
+        
+<div class="hero-section" id="id-1"><div class="hero-content"> <h1>Yellow Mango!</h1> 
+    <h2>Discover delicious recipes, save your favorites, and find the perfect meal for every occasion.</h2> 
+    <img alt="bear" class="bear" src="img/bear.png" />
+    <div class="button-container"> <button type="button">Browse Recipes</button> 
+        <button type="button">Sign Up</button> </div> 
+</div>
+</div>
+        <!-- about
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+         <h2 id="id-2">About Yellow Mango</h2>
+        <p>Yellow Mango is a digital cookbook designed to help anyone discover delicious recipes based on cooking time, ingredients, and meal type. Join one of our cooking classes to learn new techniques, explore exciting recipes, and gain confidence in the kitchen. Whether you're a beginner or an experienced home cook, there's something for everyone!</p>
+        <h3>What to Expect</h3>
+        <h4>Discover</h4>
+
+<div class="discover-container">
+
+    <div class="discover-card">
+        <h3>🥭 Recipe Categories</h3>
+        <p>Browse breakfast, lunch, and dinner recipes.</p>
+    </div>
+
+    <div class="discover-card">
+        <h3>💛 Ingredient Search</h3>
+        <p>Discover recipes using ingredients already in your kitchen.</p>
+    </div>
+
+    <div class="discover-card">
+        <h3>👩‍🍳 Favorites</h3>
+        <p>Save meals you love and revisit them anytime.</p>
+    </div>
+
+</div> 
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+         <h2>Featured Recipes</h2>
+        <div class="recipe-container">
+        <!-- Recipe Card 1-->
+       <div class="recipe-card">
+
+            <img alt="BLTA" class="BLTA-card"  src="img/BLTA Sandwich.jpg"/>
+            <h3>BLTA Sandwich</h3>
+
+            <p class="description">
+            A quick and delicious sandwich packed with crunchy, creamy, and savory flavors.
+            </p>
+            <div class="recipe-info">
+            <div class="info-box">
+                <b>Time:</b> 8 min
+            </div>
+        </div>
+        </div> 
+
+        <!-- Recipe Card 2-->
+        <div class="recipe-card">
+        <img alt="Kimchi"  class="Kimchi-card" src="img/Kimchi Fried Rice.jpg"/>
+        <h3>Kimchi Fried Rice</h3>
+        <p>A quick and flavorful Korean-inspired dish made with savory sausage, tangy kimchi, rice, and fresh vegetables.</p>
+        <div class="recipe-info">
+            <div class="info-box">
+                <b>Time:</b> 25 min
+            </div>
+            <div class="info-box">
+                <b></b>
+            </div>
+        </div>
+        </div> 
+        
+        <!-- Recipe Card 3-->
+         <div class="recipe-card">
+        <img alt="Sliders"  class="Sliders-card" src="img/minisliders.png"/>
+        <h3>Mini Sliders</h3>
+        <p>Mini burgers loaded with big flavor, perfect for parties or quick meals.</p>
+        <div class="recipe-info">
+            <div class="info-box">
+                <b>Time:</b> 25 min
+            </div>
+            <div class="info-box">
+                <b></b>
+            </div>
+        </div>
+        </div>
+    </div> 
+
+        <!-- rsvp [PLACEHOLDER] [ADDED IN UNIT 6] -->
+    <div id="rsvp">
+        <h2>RSVP</h2>
+        <p id="rsvp-count">⭐ 3 people have RSVP'd to this event!</p>
+        <div class="rsvp-container">
+
+        <div class="rsvp-para">
+            <p>
+                Join the Yellow Mango community! RSVP to receive delicious
+                recipes, cooking tips, and invitations to our virtual
+                cooking classes.
+            </p>
+        </div>
+
+        <div class="rsvp-participants">
+            <p>🎟️ DJ from Texas has RSVP'd.</p>
+            <p>🎟️ Amy from New York has RSVP'd.</p>
+            <p>🎟️ Teresa from Montana has RSVP'd.</p>
+        </div>
+
+    </div>
+
+    <div class="form-container">
+
+        <form id="rsvp-form" title="rsvp-form">
+
+    <label for="name">Name</label><br>
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your name"
+        required
+    ><br><br>
+
+    <label for="email">Email</label><br>
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required
+    ><br><br>
+
+    <label for="state">State</label><br>
+    <input
+        type="text"
+        id="state"
+        name="state"
+        placeholder="Enter your state"
+        required
+    >
+    <button id="rsvp-button" type="submit">Submit RSVP</button>
+
+
+</form>
+
+    </div>
+
+</div>
+        <!-- success modal [PLACEHOLDER] [ADDED IN UNIT 9] --> 
+         <!-- Success Modal -->
+<div id="success-modal" class="modal">
+    <div class="modal-container">
+        <div class="modal-item">
+            <h2 id="modal-text">
+                Thanks for RSVPing!
+            </h2>
+
+            <p>
+                We’re excited to welcome you to the Yellow Mango community.
+            </p>
+        </div>
+
+        <div class="modal-item">
+            <img
+                id="modal-image"
+                src="img/bear.png"
+                alt="Yellow Mango bear celebrating"
+            >
+        </div>
+    </div>
+</div>
+
+        <h2>Links</h2> 
+
+        <a class="block" href="https://www.youtube.com/watch?v=ta0f9ra_Q9o">
+            <article>
+                <h3>This Is The Trick To a Perfect BLT Sandwich</h3>
+                <p>A youtube video tutorial on how to make the Perfect BLT Sandwich.</p>
+            </article>
+        </a>
+            
+        <a class="block" href="https://www.youtube.com/watch?v=ZNtyKUwN8WM">
+            <article>
+                <h3>Easy Kimchi Fried Rice Recipe | SUPER FAST + SUPER TASTY!</h3>
+                <p>A youtube video tutorial on how to make kimchi fried rice.</p>
+            </article>
+        </a>
+        <footer class="footer">
+        <p> Discover • Cook • Enjoy</p>
+        <p>🥭 Yellow Mango</p>
+        </footer>
+        <script type="text/javascript" src="script.js"></script>
+        <script src="index.js"></script>
+
+    </body> 
+
+</html>
